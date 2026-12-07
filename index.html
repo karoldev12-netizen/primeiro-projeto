@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Meu primeiro site</title>
+
+    <link rel="stylesheet" href="style.css">
+    <style>
+        
+body {
+    background-color: #cbc1e7;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 100px;
+}
+
+h1 {
+    color: #5e54e7;
+    font-size: 40px;
+}
+
+p {
+    color: #444;
+    font-size: 20px;
+    cursor: pointer;
+}
+p:hover {
+    color: #d85353;
+    font-size: 20px;
+
+}
+
+button {
+    background-color: #e75480;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 50px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #d80c0c;
+}
+
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Olá, mundo! 💗</h1>
+    
+
+    <p>Estou aprendendo programação!</p>
+
+
+    
+
+    <button onclick="mostrarMensagem()">
+        Clique aqui!
+    </button>
+    <p id="gato"></p>
+
+
+
+
+    <button onclick="mostrar()">aqui</button>
+
+    <p id="carta"></p>
+
+
+
+
+
+
+
+
+
+<h2>Meu contador 💜</h2>
+
+<p id="numero">Karol</p>
+
+<button onclick="contar()">
+    Clique para contar!
+</button>
+
+
+    
+
+
+    <script>
+        function mostrarMensagem() {
+
+    document.getElementById("gato").innerText =
+        "Parabéns! Você está aprendendo programação! 💗";
+
+}
+
+
+
+
+
+
+
+
+
+
+function mostrar() {
+    
+    document.getElementById("carta").innerText = 
+    "parabéns" 
+
+}
+let numero = 0;
+
+function contar() {
+
+    numero++;
+
+    document.getElementById("numero").innerText = numero;
+
+}
+
+
+
+
+    </script>
+    
+
+</body>
+</html>
